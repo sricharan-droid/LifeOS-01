@@ -1,0 +1,91 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="512" height="512"
+     viewBox="0 0 512 512">
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BDEFEA"/>
+      <stop offset="45%" stop-color="#287B68"/>
+      <stop offset="100%" stop-color="#123D32"/>
+    </linearGradient>
+
+    <linearGradient id="mountain" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D8F3E7"/>
+      <stop offset="100%" stop-color="#174D3C"/>
+    </linearGradient>
+
+    <clipPath id="rounded">
+      <rect width="512" height="512" rx="110"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#rounded)">
+
+    <rect width="512" height="512" fill="url(#bg)"/>
+
+    <!-- Sun -->
+    <circle cx="370" cy="130" r="65" fill="#F5F2CB"/>
+
+    <!-- Mountains -->
+    <path d="M0 260 L125 125 L195 205 L280 95
+             L430 245 L512 175 L512 512 L0 512Z"
+          fill="url(#mountain)"/>
+
+    <path d="M125 125 L155 190 L195 205 L280 95
+             L245 190 L280 165 L310 230 L430 245
+             L280 275 L150 260 L0 330Z"
+          fill="#276E59" opacity=".8"/>
+
+    <!-- Forest -->
+    <path d="M0 300 L45 245 L90 320 L130 250
+             L175 335 L220 260 L275 340 L330 255
+             L380 335 L435 245 L512 320 L512 512
+             L0 512Z"
+          fill="#174D3B"/>
+
+    <!-- Lake -->
+    <path d="M0 395 Q256 365 512 395 L512 512 L0 512Z"
+          fill="#164E51"/>
+
+    <path d="M80 425 Q256 405 430 425"
+          stroke="#9CE4D2" stroke-width="5" fill="none"
+          opacity=".6"/>
+
+    <!-- Logo -->
+    <circle cx="256" cy="260" r="105"
+            fill="#F0F8E9" opacity=".95"/>
+
+    <text x="256" y="286"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="100"
+          font-weight="bold"
+          fill="#245641">L</text>
+
+    <!-- Leaf -->
+    <path d="M275 275 Q300 205 355 205
+             Q350 265 275 275Z"
+          fill="#75B99A"/>
+
+    <path d="M280 270 L340 215"
+          stroke="#245641" stroke-width="5"
+          fill="none"/>
+
+    <!-- Brand -->
+    <text x="256" y="420"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="49"
+          font-weight="bold"
+          fill="#FFFFFF">LIFE OS</text>
+
+    <text x="256" y="458"
+          text-anchor="middle"
+          font-family="Arial, sans-serif"
+          font-size="17"
+          letter-spacing="3"
+          fill="#D8F3E7">PLAN • TRACK • GROW</text>
+
+  </g>
+</svg>
